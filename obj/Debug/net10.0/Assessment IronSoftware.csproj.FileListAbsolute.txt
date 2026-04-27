@@ -1,0 +1,14 @@
+/Users/ashik/Automation/Assessment IronSoftware/obj/Debug/net10.0/Assessment IronSoftware.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ashik/Automation/Assessment IronSoftware/obj/Debug/net10.0/Assessment IronSoftware.AssemblyInfoInputs.cache
+/Users/ashik/Automation/Assessment IronSoftware/obj/Debug/net10.0/Assessment IronSoftware.AssemblyInfo.cs
+/Users/ashik/Automation/Assessment IronSoftware/obj/Debug/net10.0/Assessment IronSoftware.csproj.CoreCompileInputs.cache
+/Users/ashik/Automation/Assessment IronSoftware/bin/Debug/net10.0/Assessment IronSoftware
+/Users/ashik/Automation/Assessment IronSoftware/bin/Debug/net10.0/Assessment IronSoftware.deps.json
+/Users/ashik/Automation/Assessment IronSoftware/bin/Debug/net10.0/Assessment IronSoftware.runtimeconfig.json
+/Users/ashik/Automation/Assessment IronSoftware/bin/Debug/net10.0/Assessment IronSoftware.dll
+/Users/ashik/Automation/Assessment IronSoftware/bin/Debug/net10.0/Assessment IronSoftware.pdb
+/Users/ashik/Automation/Assessment IronSoftware/obj/Debug/net10.0/Assessment IronSoftware.dll
+/Users/ashik/Automation/Assessment IronSoftware/obj/Debug/net10.0/refint/Assessment IronSoftware.dll
+/Users/ashik/Automation/Assessment IronSoftware/obj/Debug/net10.0/Assessment IronSoftware.pdb
+/Users/ashik/Automation/Assessment IronSoftware/obj/Debug/net10.0/Assessment IronSoftware.genruntimeconfig.cache
+/Users/ashik/Automation/Assessment IronSoftware/obj/Debug/net10.0/ref/Assessment IronSoftware.dll
